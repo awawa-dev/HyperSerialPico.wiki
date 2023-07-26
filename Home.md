@@ -4,6 +4,7 @@ To use latest version of HyperSerialPico, you need latest HyperHDR v20 or newer 
 
 ## If you do not follow the correct order given in the manual, the Github Action may not trigger after saving changes to the configuration file.
 
+
 1) Fork the project. You will commit all changes to your forked repository.
 
 ![obraz](https://github.com/awawa-dev/HyperSerialPico/assets/69086569/bbba24f9-6abf-4f58-ac3d-e3d220358b3c)
