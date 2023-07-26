@@ -2,7 +2,7 @@
 
 To use latest version of HyperSerialPico, you need latest HyperHDR v20 or newer and to use Github Action to build a custom firmware follow the steps in the order.
 
-## If you do not follow the correct order given in the manual, the Github Action may not trigger after saving changes to the configuration file.
+## If you do not follow the correct order given in the manual, the Github Action may not trigger after saving changes to the configuration file.  
   
 1) Fork the project. You will commit all changes to your forked repository.
 
