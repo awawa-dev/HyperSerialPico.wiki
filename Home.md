@@ -28,9 +28,9 @@ To use latest version of HyperSerialPico, you need latest HyperHDR v20 or newer 
 
 ---
 
-5) Save changes (at the bottom of the page)
+5) When you're ready, save/commit your changes
 
-![obraz](https://user-images.githubusercontent.com/69086569/205495228-c1ca6647-16d4-4dea-a309-47a96b96a738.png)
+![obraz](https://github.com/awawa-dev/HyperSerialPico/assets/69086569/66acbcaf-a821-4d43-bae0-5b581c5bf3d2)
 
 ---
 
