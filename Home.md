@@ -36,7 +36,7 @@ To use latest version of HyperSerialPico, you need latest HyperHDR v20 or newer 
 
 6) The firmware build should start immediately. After few minutes download your firmware
 
-![obraz](https://user-images.githubusercontent.com/69086569/205495539-bbcd9219-8791-4759-9405-6ff4a99a9c26.png)
+![obraz](https://github.com/awawa-dev/HyperSerialPico/assets/69086569/44da3244-e896-4fd9-871c-224559653355)
 
 ---
 
