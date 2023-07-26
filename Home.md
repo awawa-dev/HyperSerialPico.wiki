@@ -22,27 +22,19 @@ To use latest version of HyperSerialPico, you need latest HyperHDR v20 or newer 
 
 ---
 
-4) Turn on the online editor
+4) Turn on the online editor and change the settings you need
 
-![obraz](https://user-images.githubusercontent.com/69086569/205494939-b65d830d-d98f-4439-b935-8a81732bfe0b.png)
-
----
-
-5) Change default speed (`-DSERIALCOM_SPEED=`**2000000**) to desired speed.
+![obraz](https://github.com/awawa-dev/HyperSerialPico/assets/69086569/ce1bae48-5ce2-4219-8be7-1dc8163ae85a)
 
 ---
 
-6) Change pinout (`-DDATA_PIN=`**2** `-DCLOCK_PIN=`**4**) to desired pinout. `-DCLOCK_PIN` is used only for SPI leds, not for sk6812 or ws2812b.
-
----
-
-7) Save changes (at the bottom of the page)
+5) Save changes (at the bottom of the page)
 
 ![obraz](https://user-images.githubusercontent.com/69086569/205495228-c1ca6647-16d4-4dea-a309-47a96b96a738.png)
 
 ---
 
-8) After few minutes download your firmware
+6) The firmware build should start immediately. After few minutes download your firmware
 
 ![obraz](https://user-images.githubusercontent.com/69086569/205495539-bbcd9219-8791-4759-9405-6ff4a99a9c26.png)
 
